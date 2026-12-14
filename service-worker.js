@@ -1,12 +1,12 @@
 /* Studio Yuch PWA protocol 4: network-first navigation, scoped cache, exact build handshake. */
 const YUCH_SW_PROTOCOL=4;
-const VERSION="1.6.0";
+const VERSION="1.7.0";
 const PREFIX='yuch:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const DOC=new URL('index.html',self.registration.scope).href;
 const ROOT=new URL('./',self.registration.scope).href;
 const REQUIRED=["./index.html","./art/memento.png","./club-online.css","./club-online.js","./club-shared.js","./firebase-config.js","./music/duck-dance.mp3","./yuch-network.js"];
-const OPTIONAL=["./yuch-icons/1.4.0/icon-192.png","./icon-192.png","./yuch-icons/1.4.0/icon-512.png","./icon-512.png","./yuch-icons/1.4.0/apple-touch-icon.png","./apple-touch-icon.png","./yuch-icons/1.4.0/favicon-32.png","./favicon-32.png","./yuch-icons/1.4.0/favicon-16.png","./favicon-16.png","./yuch-icons/1.4.0/favicon.ico","./favicon.ico","./yuch-icons/1.4.0/icon-maskable.png","./icon-maskable.png","./manifest.webmanifest"];
+const OPTIONAL=["./yuch-icons/1.7.0/icon-192.png","./icon-192.png","./yuch-icons/1.7.0/icon-512.png","./icon-512.png","./yuch-icons/1.7.0/apple-touch-icon.png","./apple-touch-icon.png","./yuch-icons/1.7.0/favicon-32.png","./favicon-32.png","./yuch-icons/1.7.0/favicon-16.png","./favicon-16.png","./yuch-icons/1.7.0/favicon.ico","./favicon.ico","./yuch-icons/1.7.0/icon-maskable.png","./icon-maskable.png","./manifest.webmanifest"];
 const absolute=p=>new URL(p,self.registration.scope).href;
 const NAV_TIMEOUT=1500;
 const network=async request=>{
